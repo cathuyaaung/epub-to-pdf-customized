@@ -1,0 +1,11 @@
+# Source books and generated output are not committed — they're the
+# user's own copyrighted material, not part of the tool.
+input/
+*.epub
+work/
+*.pdf
+preview_*.png
+
+__pycache__/
+*.pyc
+.venv/
